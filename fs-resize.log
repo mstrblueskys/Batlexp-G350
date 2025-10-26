@@ -1,0 +1,3 @@
+2025-01-08T08:33:03+0000
+/dev/mmcblk0p2 /storage ext4 rw,noatime,data=ordered 0 0
+DISK: /dev/mmcblk0  PART: /dev/mmcblk0p2
